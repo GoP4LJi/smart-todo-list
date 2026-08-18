@@ -1,0 +1,12 @@
+{
+  "name": "smart-todo-list",
+  "version": "1.0.0",
+  "description": "Clean modern productivity dashboard with Local Storage",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "start": "python3 -m http.server 3000"
+  },
+  "keywords": ["todo", "productivity", "localstorage", "vanilla-js"],
+  "author": "Gopal Ji Tomar",
+  "license": "MIT"
+}
